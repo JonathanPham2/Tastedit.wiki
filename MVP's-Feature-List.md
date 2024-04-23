@@ -1,4 +1,4 @@
-1. Posts
+# 1. Posts
 Logged-in users can create, view, edit, and delete their posts.
 2. Comments
 Logged-in users can create, view, edit, and delete comments.

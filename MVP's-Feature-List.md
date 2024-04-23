@@ -1,10 +1,11 @@
-# 1. Posts
-* Logged-in users can create, view, edit, and delete their posts.
-2. Comments
-Logged-in users can create, view, edit, and delete comments.
-3. Favorites
+# 1. Dishes
+* Logged-in users can create, view, edit, and delete their dishes.
+* Users can upload up to four images for each dishes
+#2. Reviews
+* Logged-in users can create, view, edit, and delete reviews.
+#3. Favorites
 Logged-in users can like and unlike posts
-4. Following Users
+4. 
 Logged-in users can follow and unfollow other users.
 Logged-in users can view their followers and who they follow.
 Bonus Features

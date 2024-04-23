@@ -1,7 +1,8 @@
 # 1. Dishes
 * Logged-in users can create, view, edit, and delete their dishes.
 * Users can upload up to four images for each dishes
-#2. Reviews
+
+# 2. Reviews
 * Logged-in users can create, view, edit, and delete reviews.
 #3. Favorites
 Logged-in users can like and unlike posts
